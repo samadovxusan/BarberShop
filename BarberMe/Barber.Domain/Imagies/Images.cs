@@ -5,7 +5,7 @@ namespace Barber.Domain.Imagies;
 
 public class Images : AuditableEntity
 {
-    public Guid UserId { get; set; }
+    public Guid UserProfileId { get; set; }
     public string Name { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
     public decimal Price { get; set; }
