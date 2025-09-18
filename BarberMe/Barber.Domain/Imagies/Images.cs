@@ -1,0 +1,14 @@
+using Barber.Domain.Common.Entities;
+using Barber.Domain.Users;
+
+namespace Barber.Domain.Imagies;
+
+public class Images : AuditableEntity
+{
+    public Guid UserId { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public string Description { get; set; } = string.Empty;
+    public decimal Price { get; set; }
+    public string ImagePath { get; set; } = String.Empty;
+    public UserProfile UserProfile { get; set; } = null!;
+}

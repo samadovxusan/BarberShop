@@ -9,7 +9,7 @@ public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
     {
         var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
         optionsBuilder.UseNpgsql(
-            "User ID=postgres;Password=postgres;Host=localhost;Port=5432;Database=BarberDB;IncludeErrorDetail = true");
+            "Host=95.47.238.221;Port=5432;Database=BarberD;Username=postgres;Password=pgbest");
 
         return new AppDbContext(optionsBuilder.Options);
     }

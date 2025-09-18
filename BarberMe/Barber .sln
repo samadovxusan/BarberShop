@@ -38,6 +38,7 @@ Global
 		{9BBD3E8A-52B2-44E4-893A-17ED5CE8451E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{9BBD3E8A-52B2-44E4-893A-17ED5CE8451E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9BBD3E8A-52B2-44E4-893A-17ED5CE8451E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BBD3E8A-52B2-44E4-893A-17ED5CE8451E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
