@@ -2,10 +2,12 @@ using System.Reflection;
 using System.Text;
 using System.Text.Json.Serialization;
 using Barber.Application.Common.Settings;
+using Barber.Application.Images.Service;
 using Barber.Application.UserApp.Auth.Services;
 using Barber.Application.UserApp.UserProfiles.Service;
 using Barber.Application.UserApp.Users.Services;
 using Barber.Infrastructure.Common.Caching;
+using Barber.Infrastructure.Images.Service;
 using Barber.Infrastructure.UserApp.Auth.Service;
 using Barber.Infrastructure.UserApp.UserProfiles.Service;
 using Barber.Infrastructure.UserApp.Users.Service;
@@ -78,14 +80,12 @@ public static partial class HostConfiguration
         builder.Services.AddScoped<IUserRepository, UserRepository>();
         builder.Services.AddScoped<IUserService, UserService>();
         //userProfile
-
         builder.Services.AddScoped<IUserProfileRepository, UserProfileRepository>();
-
         builder.Services.AddScoped<IUserProfileService, UserProfileService>();
-
         //Auth
-
         builder.Services.AddScoped<IAuthService, AuthService>();
+        //Images
+        builder.Services.AddScoped<IImageService, ImageService>();
 
 
         #region Jwt
