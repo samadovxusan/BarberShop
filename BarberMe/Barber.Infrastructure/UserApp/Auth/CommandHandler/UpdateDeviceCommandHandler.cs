@@ -6,9 +6,10 @@ namespace Barber.Infrastructure.UserApp.Auth.CommandHandler;
 
 public class UpdateDeviceCommandHandler(IAuthService authService) : ICommandHandler<UpdateDeviceCommand, bool>
 {
-	public async Task<bool> Handle(UpdateDeviceCommand request, CancellationToken cancellationToken)
-	{
-		var result = await authService.UpdateDeviceToken(request.DeviceId, request.DeviceToken, default, cancellationToken);
-		return result;
-	}
+    public async Task<bool> Handle(UpdateDeviceCommand request, CancellationToken cancellationToken)
+    {
+        var result =
+            await authService.UpdateDeviceToken(request.DeviceId, request.DeviceToken, default, cancellationToken);
+        return result;
+    }
 }
